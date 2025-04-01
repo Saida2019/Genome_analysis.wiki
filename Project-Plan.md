@@ -14,51 +14,51 @@ This study aims to leverage genomics and transcriptomics to compare the wild-typ
 
 ## Methodology
 ###### Genome Assembly
-a. Quality control of raw reads:
+1. Quality control of raw reads:
 
 * FastQC (for assessing read quality)
 * Trimmomatic (short reads preprocessing)
 * Porechop (long reads preprocessing
 
-b. Genome assembly using long reads:
+2. Genome assembly using long reads:
 
 * Flye v2.9 (for assembling Nanopore long-read data)
     
-c. Polishing the assembly to correct errors:
+3. Polishing the assembly to correct errors:
 
 * Pilon v1.22 (using Illumina short reads)
     
-d. Validation of the assembly:
+4. Validation of the assembly:
 
 * MUMmerplot
 
 
 ###### Genome Annotation
-a. Identification of protein-coding genes and regulatory elements:
+1. Identification of protein-coding genes and regulatory elements:
 
 * Prokka v1.11 (for automated genome annotation)
 * eggNOGmapper
-b. Genomic Rearrangements Analysis:
+2. Genomic Rearrangements Analysis:
 
 * BLASTN (to compare genomes against each other)
 * Filtering criteria: 99% sequence identity
  
 ###### Transcriptome Analysis
-a. Alignment of RNA-Seq reads to the assembled genome:
+1. Alignment of RNA-Seq reads to the assembled genome:
 
 * BWA (for read mapping)
 * Genome: *S. rimosus* R7 (chromosome and plasmid)
     
-b. Counting Reads Mapping to Gene Features:
+2. Counting Reads Mapping to Gene Features:
 
 * Htseq
 * FeatureCounts v2.0.0
 
-c. Differential Gene Expression (DGE) Analysis:
+3. Differential Gene Expression (DGE) Analysis:
 
 * DESeq2 (R code)
 
-d. Functional Annotation of Differentially Expressed Genes (DEGs):
+4. Functional Annotation of Differentially Expressed Genes (DEGs):
 
 * eggNOGmapper (for gene function mapping)
 
