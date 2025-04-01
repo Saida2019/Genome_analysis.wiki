@@ -16,9 +16,9 @@ This study aims to leverage genomics and transcriptomics to compare the wild-typ
 ###### Genome Assembly
 a. Quality control of raw reads:
 
-    - FastQC (for assessing read quality)
-    - Trimmomatic (short reads preprocessing)
-    - Porechop (long reads preprocessing
+* FastQC (for assessing read quality)
+* Trimmomatic (short reads preprocessing)
+* Porechop (long reads preprocessing
 
 b. Genome assembly using long reads:
 
