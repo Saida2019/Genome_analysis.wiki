@@ -22,45 +22,45 @@ a. Quality control of raw reads:
 
 b. Genome assembly using long reads:
 
-    - Flye v2.9 (for assembling Nanopore long-read data)
+* Flye v2.9 (for assembling Nanopore long-read data)
     
 c. Polishing the assembly to correct errors:
 
-    - Pilon v1.22 (using Illumina short reads)
+* Pilon v1.22 (using Illumina short reads)
     
 d. Validation of the assembly:
 
-    - MUMmerplot
+* MUMmerplot
 
 
 ###### Genome Annotation
 a. Identification of protein-coding genes and regulatory elements:
 
-    - Prokka v1.11 (for automated genome annotation)
-    - eggNOGmapper
+* Prokka v1.11 (for automated genome annotation)
+* eggNOGmapper
 b. Genomic Rearrangements Analysis:
 
-    - BLASTN (to compare genomes against each other)
-    - Filtering criteria: 99% sequence identity
+* BLASTN (to compare genomes against each other)
+* Filtering criteria: 99% sequence identity
  
 ###### Transcriptome Analysis
 a. Alignment of RNA-Seq reads to the assembled genome:
 
-    - BWA (for read mapping)
-    - Genome: *S. rimosus* R7 (chromosome and plasmid)
+* BWA (for read mapping)
+* Genome: *S. rimosus* R7 (chromosome and plasmid)
     
 b. Counting Reads Mapping to Gene Features:
 
-    - Htseq
-    - FeatureCounts v2.0.0
+* Htseq
+* FeatureCounts v2.0.0
 
 c. Differential Gene Expression (DGE) Analysis:
 
-    - DESeq2 (R code)
+* DESeq2 (R code)
 
 d. Functional Annotation of Differentially Expressed Genes (DEGs):
 
-    - eggNOGmapper (for gene function mapping)
+* eggNOGmapper (for gene function mapping)
 
 
 ## Timeline & Milestones   
