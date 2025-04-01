@@ -26,7 +26,7 @@ b. Genome assembly using long reads:
     
 c. Polishing the assembly to correct errors:
 
-    * Pilon v1.22 (using illumina short reads)
+    * Pilon v1.22 (using Illumina short reads)
     
 d. Validation of the assembly:
 
@@ -47,7 +47,7 @@ b. Genomic Rearrangements Analysis:
 a. Alignment of RNA-Seq reads to the assembled genome:
 
     * Tool: BWA (for read mapping)
-    * Genome: S. rimosus R7 (chromosome and plasmid)
+    * Genome: *S. rimosus* R7 (chromosome and plasmid)
     
 b. Counting Reads Mapping to Gene Features:
 
