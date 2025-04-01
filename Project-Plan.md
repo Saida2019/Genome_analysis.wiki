@@ -44,7 +44,7 @@ b. Genomic Rearrangements Analysis:
     * * Filtering criteria: 99% sequence identity
  
 ###### Transcriptome Analysis
-a. Alignment of RNA-Seq reads to the assembled genome:
+a. Alignment of RNA-Seq Reads to the Assembled Genome:
 
     * BWA (for read mapping)
     * Genome: *S. rimosus* R7 (chromosome and plasmid)
