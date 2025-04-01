@@ -14,34 +14,34 @@ This study aims to leverage genomics and transcriptomics to compare the wild-typ
 
 ## Methodology 
 ###### Genome Assembly
-a. Quality control of raw reads:
+a. Quality Control of Raw Reads:
 
     * FastQC (for assessing read quality)
     * Trimmomatic (short reads preprocessing)
     * Porechop (long reads preprocessing
 
-b. Genome assembly using long reads:
+b. Genome Assembly Using Long Reads:
 
     * Flye v2.9 (for assembling Nanopore long-read data)
     
-c. Polishing the assembly to correct errors:
+c. Polishing the Assembly to Correct Errors:
 
     * Pilon v1.22 (using illumina short reads)
     
-d. Validation of the assembly:
+d. Validation of the Assembly:
 
     * MUMmerplot
 
 
 ###### Genome Annotation
-a. Identification of protein-coding genes and regulatory elements:
+a. Identification of Protein-coding Genes and Regulatory Elements:
 
-    * Prokka v1.11 (for automated genome annotation)
+    * Prokka v1.11 
     * eggNOGmapper
 b. Genomic Rearrangements Analysis:
 
     * BLASTN (to compare genomes against each other)
-    * Filtering criteria: 99% sequence identity
+    * * Filtering criteria: 99% sequence identity
  
 ###### Transcriptome Analysis
 a. Alignment of RNA-Seq reads to the assembled genome:
@@ -56,7 +56,7 @@ b. Counting Reads Mapping to Gene Features:
 
 c. Differential Gene Expression (DGE) Analysis:
 
-    * DESeq2
+    * DESeq2 (R code)
 
 d. Functional Annotation of Differentially Expressed Genes (DEGs):
 
