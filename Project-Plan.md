@@ -17,8 +17,8 @@ This study aims to leverage genomics and transcriptomics to compare the wild-typ
 1. Quality control of raw reads:
 
 * * FastQC (for assessing read quality)
-* Trimmomatic (short reads preprocessing)
-* Porechop (long reads preprocessing
+*>  Trimmomatic (short reads preprocessing)
+* * * Porechop (long reads preprocessing
 
 2. Genome assembly using long reads:
 
@@ -41,7 +41,7 @@ This study aims to leverage genomics and transcriptomics to compare the wild-typ
 2. Genomic Rearrangements Analysis:
 
 * BLASTN (to compare genomes against each other)
-* Filtering criteria: 99% sequence identity
+> Filtering criteria: 99% sequence identity
  
 ###### Transcriptome Analysis
 1. Alignment of RNA-Seq reads to the assembled genome:
