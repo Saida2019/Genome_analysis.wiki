@@ -1,4 +1,4 @@
-# Genomic and Transcriptomic Analysis of Streptomyces rimosus Hyperproducer and Wild-Type Strains
+# Genomic and Transcriptomic Analysis of *Streptomyces rimosus* Hyperproducer and Wild-Type Strains
  
 ## Project Overview
 
