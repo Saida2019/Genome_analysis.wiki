@@ -18,7 +18,7 @@ a. Quality Control of Raw Reads:
 
     * FastQC (for assessing read quality)
     * Trimmomatic (short reads preprocessing)
-    * Porechop (long reads preprocessing
+    * Porechop (long reads preprocessing)
 
 b. Genome Assembly Using Long Reads:
 
