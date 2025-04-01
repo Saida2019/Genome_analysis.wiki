@@ -4,7 +4,7 @@
 
 The biosynthesis of antibiotics involves intricate metabolic pathways, which complicates the development of strains via rational metabolic engineering. Consequently, microbial strains are often subjected to mutagenesis and subsequently selected for improved productivity. *Streptomyces rimosus* synthesizes oxytetracycline through a type II polyketide synthase (PKS) pathway, utilizing nine molecules of malonyl-CoA, which is synthesized from acetyl-CoA via carboxylation. The classical mutant *S. rimosus* HP126 produces up to 65 times more oxytetracycline than its wild-type strain, *S. rimosus* ATCC 10970 (R7), making it the primary strain used in industrial-scale oxytetracycline production. This study seeks to investigate the molecular alterations induced by classical mutagenesis in *S. rimosus*.
  
-##  <span style="color:green;">Project Objectives</span>
+## Project Objectives
 
 This study aims to leverage genomics and transcriptomics to compare the wild-type *S. rimosus* (ATCC 10970, R7) and hyperproducing mutant (*S. rimosus* HP126) strains in order to identify the key genetic and regulatory factors underlying enhanced oxytetracycline biosynthesis.
 
@@ -12,7 +12,7 @@ This study aims to leverage genomics and transcriptomics to compare the wild-typ
 * Validate the findings by identifying genomic mutations and differential gene expression patterns associated with the increased oxytetracycline production in the hyperproducer strain.
 
 
-##  <span style="color:green;">Methodology</span>
+## Methodology
 ###### Genome Assembly
 a. Quality control of raw reads:
 
