@@ -6,10 +6,11 @@ The biosynthesis of antibiotics involves intricate metabolic pathways, which com
  
 ## Project Objectives
 
-This study aims to leverage genomics and transcriptomics to compare the wild-type *S. rimosus* (ATCC 10970, R7) and hyperproducing mutant (*S. rimosus* HP126) strains in order to identify the key genetic and regulatory factors underlying enhanced oxytetracycline biosynthesis.
+This study seeks to utilize genomics and transcriptomics to compare the wild-type S. rimosus (ATCC 10970, R7) and the hyperproducing mutant (*S. rimosus* HP126) strains, aiming to uncover the key genetic and regulatory factors responsible for enhanced oxytetracycline biosynthesis. Specifically, the study aims to:
 
-* Reproduce the genome assembly, annotation, and transcriptomic analysis of both the hyperproducing (*S. rimosus* HP126) and wild-type (*S. rimosus R7*) strains.
-* Validate the findings by identifying genomic mutations and differential gene expression patterns associated with the increased oxytetracycline production in the hyperproducer strain.
+ * Reconstruct the genome assembly, annotation, and transcriptomic analysis for both the wild-type (*S. rimosus* R7) and hyperproducing (*S. rimosus* HP126) strains.
+
+ * Validate the results by identifying genomic mutations and differential gene expression patterns linked to increased oxytetracycline production in the hyperproducing strain.
 
 
 ## Methodology 
@@ -34,7 +35,7 @@ d. Validation of the Assembly:
 
 
 ###### Genome Annotation
-a. Identification of Protein-coding Genes and Regulatory Elements:
+a. Identification of Protein-Coding Genes and Regulatory Elements:
 
     * Prokka v1.11 
     * eggNOGmapper
