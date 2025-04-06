@@ -17,61 +17,62 @@ This study seeks to utilize genomics and transcriptomics to compare the wild-typ
 ###### Genome Assembly
 a. Quality Control of Raw Reads:
 
-    * FastQC (for assessing read quality)
-    * Trimmomatic (short reads preprocessing)
-    * Porechop (long reads preprocessing)
+* FastQC (for assessing read quality)
+* Trimmomatic (short reads preprocessing)
+* Porechop (long reads preprocessing)
 
 b. Genome Assembly Using Long Reads:
 
-    * Flye v2.9 (for assembling Nanopore long-read data)
+* Flye v2.9 (for assembling Nanopore long-read data)
     
 c. Polishing the Assembly to Correct Errors:
 
-    * Pilon v1.22 (using illumina short reads)
+* Pilon v1.22 (using illumina short reads)
     
 d. Validation of the Assembly:
 
-    * MUMmerplot
+* MUMmerplot
 
 
 ###### Genome Annotation
 a. Identification of Protein-Coding Genes and Regulatory Elements:
 
-    * Prokka v1.11 
-    * eggNOGmapper
+* Prokka v1.11 
+* eggNOGmapper
+
 b. Genomic Rearrangements Analysis:
 
-    * BLASTN (to compare genomes against each other)
-    * * Filtering criteria: 99% sequence identity
+* BLASTN (to compare genomes against each other)
+* * Filtering criteria: 99% sequence identity
  
 ###### Transcriptome Analysis
 a. Alignment of RNA-Seq Reads to the Assembled Genome:
 
-    * BWA (for read mapping)
-    * Genome: *S. rimosus* R7 (chromosome and plasmid)
+* BWA (for read mapping)
+* Genome: *S. rimosus* R7 (chromosome and plasmid)
     
 b. Counting Reads Mapping to Gene Features:
 
-    * Htseq
-    * FeatureCounts v2.0.0
+* Htseq
+* FeatureCounts v2.0.0
 
 c. Differential Gene Expression (DGE) Analysis:
 
-    * DESeq2 (R code)
+* DESeq2 (R code)
 
 d. Functional Annotation of Differentially Expressed Genes (DEGs):
 
-    * eggNOGmapper (for gene function mapping)
+* eggNOGmapper (for gene function mapping)
 
 
 ## Timeline & Milestones   
 
 | Date           | Step                                | Tool(s)            | Estimated Time                                    | Status  |
 |----------------|-------------------------------------|--------------------|---------------------------------------------------|---------|
-| 03 April       | Quality control                     | FastQC             | RNA: 15 min (2 cores) <br> DNA: 1 min (2 cores)    | Pending |
-|                | Short reads preprocessing           | Trimmomatic        | DNA: <5 min/sample <br> RNA: <15 min/sample        | Pending |
-|                | Long reads preprocessing            | Porechop           | 1.5 h (2 cores)                                   | Pending |
-| 07 April       | Genome assembly                     | Flye v2.9          | 2 h (2 cores)                                     | Pending |
+| 03 April       | Quality control                     | FastQC             | RNA: 15 min (2 cores) <br> DNA: 1 min (2 cores)    | Done |
+|                | Short reads preprocessing           | Trimmomatic        | DNA: <5 min/sample <br> RNA: <15 min/sample        | Done |
+|                | Long reads preprocessing            | Porechop           | 1.5 h (2 cores)                                   | Done |
+| 07 April       | Genome assembly                     | Flye v2.9          | 2 h (2 cores)                                     | Done |
 |                | Polishing                           | Pilon v1.22        | <5 min (2 cores)                                  | Pending |
 |                | Validation                          | MUMmerplot         | <1 min (2 cores)                                  | Pending |
 | 10 April       | Genome annotation                   | Prokka v1.11       | <10 min (2 cores)                                 | Pending |
@@ -85,6 +86,25 @@ d. Functional Annotation of Differentially Expressed Genes (DEGs):
 | 15 May         | Extra analysis                      | -                  | -                                                 | Pending |
 | 17 May         | Extra analysis                      | -                  | -                                                 | Pending |
 | 20 May         | Finalizing                          | -                  | -                                                 | Pending |
+
+
+
+### Data Management
+
+For this project, raw data management, code organization, and output tracking were structured to ensure smooth operations and reproducibility. The data management system used in this project is as follows:
+
+###### Raw Data Organization: 
+* Soft links to the original raw data folder are created in the working directory on UPPMAX. This ensures that the raw data remains stored in a central location while making it easily accessible for further processing and analysis in the working directory.
+
+###### Code Management: 
+* All scripts and code used for analysis are stored in the GA_codes folder within the Genome_analysis local repository. This folder includes not only the main analysis code but also the code_outputs subfolder, which contains .out files generated during the execution of each code. This approach ensures that both the code and the results of each run are organized and traceable.
+
+###### Version Control: 
+* The local repositories are linked to a remote repository on GitHub. Updates to the code and any changes made are actively pushed to the remote repository, allowing for version control and ensuring that every modification is tracked. 
+
+###### Results Storage: 
+* The actual outputs of all running codes are stored in the GA_results folder within the working directory on UPPMAX. This folder contains several subfolders that separate different analysis runs and results. These subfolders help to clearly organize the results of various analyses, making it easier to locate specific outputs associated with different experimental conditions or runs.
+
 
 ## Deliverables
 * Assembled and annotated genome of *S. rimosus* R7 and HP126.
