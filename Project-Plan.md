@@ -73,8 +73,8 @@ d. Functional Annotation of Differentially Expressed Genes (DEGs):
 |                | Short reads preprocessing           | Trimmomatic        | DNA: <5 min/sample <br> RNA: <15 min/sample        | Done |
 |                | Long reads preprocessing            | Porechop           | 1.5 h (2 cores)                                   | Done |
 | 07 April       | Genome assembly                     | Flye v2.9          | 2 h (2 cores)                                     | Done |
-|                | Polishing                           | Pilon v1.22        | <5 min (2 cores)                                  | Pending |
-|                | Validation                          | MUMmerplot         | <1 min (2 cores)                                  | Pending |
+|                | Polishing                           | Pilon v1.22        | <5 min (2 cores)                                  | Done |
+|                | Validation                          | MUMmerplot         | <1 min (2 cores)                                  | Done |
 | 10 April       | Genome annotation                   | Prokka v1.11       | <10 min (2 cores)                                 | Pending |
 |                | Functional annotation               | eggNOGmapper       | 13 h (2 cores)                                    | Pending |
 | 22 April       | Transcriptome analysis: Read Mapping | BWA                | Indexing: <1 min <br> DNA reads: <10 min/sample <br> RNA reads: <15 min/sample | Pending |
