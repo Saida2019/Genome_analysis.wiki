@@ -78,7 +78,7 @@ d. Functional Annotation of Differentially Expressed Genes (DEGs):
 | 22 April       | Genome annotation                   | Prokka v1.11       | <10 min (2 cores)                                 | Done |
 |                | Annotation improvement               | eggNOGmapper       | <16 min (2 cores)                                    | Done |
 | 25 April       | Transcriptome analysis: Read Mapping | BWA                | Indexing: <1 min <br> DNA reads: <10 min/sample <br> RNA reads: <15 min/sample | Done |
-|                | Differential expression analysis    | FeatureCounts, DESeq2 | ~30 min/sample (Htseq) <br> <5 min/sample (FeatureCounts) <br> 15 min (DESeq2) | Pending |
+|                | Differential expression analysis    | FeatureCounts, DESeq2 | <5 min/sample (FeatureCounts) <br> 15 min (DESeq2) | Pending |
 | 28 April       |  Genome comparison      | BLAST       | -                  <1 min (2 cores)                               | Pending |
 |        |                    |              |                                   |
 | 02 May         | Biological interpretation           | -                  | -                                                 | Pending |
