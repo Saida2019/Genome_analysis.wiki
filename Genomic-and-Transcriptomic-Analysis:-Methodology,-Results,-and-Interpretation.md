@@ -114,7 +114,10 @@ Both genome assemblies exhibit high completeness and contiguity, with all BUSCO 
 ***
 ### Prokka Genome Annotation Summary – _Streptomyces rimosus_ (HP126 strain)
 
-The annotation was performed on a polished genome consisting of 4 contigs, totaling 8,772,034 base pairs. The genome annotation of the polished assembly using Prokka identified a total of 7,758 genes, including 7,646 CDSs, 21 rRNAs, 90 tRNAs, and 1 tmRNA. 
+The structural annotation was performed on a polished genome consisting of 4 contigs, totaling 8,772,034 base pairs. The genome annotation of the polished assembly using Prokka identified a total of 7,758 genes, including 7,646 CDSs, 21 rRNAs, 90 tRNAs, and 1 tmRNA. 
+
+### EggNOG-mapper annotation – _Streptomyces rimosus_ (HP126 strain)
+
 The functional categories assigned to the S. rimosus HP126 genome were analyzed using eggNOG-mapper annotations. Below is a summary of the top categories based on the number of associated genes (Table 5):
 
 Table 5. Summary of the top 8 COG categories, including description and gene counts
@@ -151,7 +154,9 @@ Orthologous gene mapping through eggNOG-mapper identifies conserved genes by ali
 
 ### Prokka Genome Annotation Summary – _Streptomyces rimosus_ (R7 strain)
 
-The annotation was also performed on a draft genome of the R7 strain consisting of 2 contigs, totaling 9,653,977 base pairs. Using Prokka, 8,532 genes were identified, including 8,416 coding sequences (CDS), 21 rRNA genes, 94 tRNA genes, and 1 tmRNA.
+The structural annotation was also performed on a draft genome of the R7 strain consisting of 2 contigs, totaling 9,653,977 base pairs. Using Prokka, 8,532 genes were identified, including 8,416 coding sequences (CDS), 21 rRNA genes, 94 tRNA genes, and 1 tmRNA.
+
+### EggNOG-mapper annotation – _Streptomyces rimosus_ (R7 strain)
 
 The eggNOG-mapper functional annotation for the R7 genome revealed the following top COG categories:
 
