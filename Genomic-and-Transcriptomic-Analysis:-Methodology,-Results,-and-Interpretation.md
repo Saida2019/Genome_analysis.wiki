@@ -187,6 +187,18 @@ Orthologous gene mapping identified 8,086 unique seed orthologs, with 21,538 tot
 
 
 ***
+## BLAST Comparison
+***
+
+To investigate genomic differences between the HP126 mutant strain and the R7 wild-type strain of Streptomyces rimosus, a nucleotide-level homology search was conducted using BLAST. The HP126 genome was used as the query against the R7 genome as the reference. The resulting alignments were filtered to retain only high-confidence hits (≥95% identity and ≥500 bp in length), and the results were visualized with Artemis Comparison Tool (ACT) to assess sequence similarity and divergence.
+ACT tool displays alignments between genomes, color-coded by identity: high-identity regions (green/blue) suggest conserved sequences, while low-identity areas (yellow/red) may indicate structural variations like insertions or deletions. Gaps between alignment blocks show where sequences differ or are missing, highlighting genetic differences such as mutations, inversions, or translocations between genomes.
+
+<img width="389" alt="image" src="https://github.com/user-attachments/assets/3f99ea30-1427-4fc1-ba32-41ad9accec84" />
+
+<img width="466" alt="image" src="https://github.com/user-attachments/assets/c88d3953-0655-474f-a47e-218c6d754586" />
+
+
+***
 ### Interpretation
 ***
 Draft
@@ -266,17 +278,6 @@ Genes on the right side of zero (positive log2 fold change) are upregulated in H
 
 Figure 3. Volcano plot showing differential gene expression between HP126 and R7 strains.
 
-
-***
-## BLAST Comparison
-***
-
-To investigate genomic differences between the HP126 mutant strain and the R7 wild-type strain of Streptomyces rimosus, a nucleotide-level homology search was conducted using BLAST. The HP126 genome was used as the query against the R7 genome as the reference. The resulting alignments were filtered to retain only high-confidence hits (≥95% identity and ≥500 bp in length), and the results were visualized with Artemis Comparison Tool (ACT) to assess sequence similarity and divergence.
-ACT tool displays alignments between genomes, color-coded by identity: high-identity regions (green/blue) suggest conserved sequences, while low-identity areas (yellow/red) may indicate structural variations like insertions or deletions. Gaps between alignment blocks show where sequences differ or are missing, highlighting genetic differences such as mutations, inversions, or translocations between genomes.
-
-<img width="389" alt="image" src="https://github.com/user-attachments/assets/3f99ea30-1427-4fc1-ba32-41ad9accec84" />
-
-<img width="466" alt="image" src="https://github.com/user-attachments/assets/c88d3953-0655-474f-a47e-218c6d754586" />
 
 
 
