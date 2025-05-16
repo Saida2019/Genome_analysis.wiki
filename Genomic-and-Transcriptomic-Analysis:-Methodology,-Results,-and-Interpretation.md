@@ -110,7 +110,7 @@ Both genome assemblies exhibit high completeness and contiguity, with all BUSCO 
 
 
 ***
-## PROKKA ANNOTATION
+## PROKKA and EggNOG Annotations
 ***
 ### Prokka Genome Annotation Summary – _Streptomyces rimosus_ (HP126 strain)
 
