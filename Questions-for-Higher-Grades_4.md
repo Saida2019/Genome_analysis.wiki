@@ -1,5 +1,3 @@
-# To get a 4:
-
 ## Reads quality control
 
 ### 1.	What is the structure of a FASTQ file? How is the quality of the data stored in the FASTQ files and how are paired reads identified?
