@@ -110,13 +110,14 @@ Both genome assemblies exhibit high completeness and contiguity, with all BUSCO 
 
 
 ***
-## PROKKA and EggNOG Annotations
+## PROKKA and eggNOG-mapper Annotations
 ***
+
 ### Prokka Genome Annotation Summary – _Streptomyces rimosus_ (HP126 strain)
 
 The structural annotation was performed on a polished genome consisting of 4 contigs, totaling 8,772,034 base pairs. The genome annotation of the polished assembly using Prokka identified a total of 7,758 genes, including 7,646 CDSs, 21 rRNAs, 90 tRNAs, and 1 tmRNA. 
 
-### EggNOG-mapper annotation – _Streptomyces rimosus_ (HP126 strain)
+### EggNOG-mapper annotation Summary – _Streptomyces rimosus_ (HP126 strain)
 
 The functional categories assigned to the S. rimosus HP126 genome were analyzed using eggNOG-mapper annotations. Below is a summary of the top categories based on the number of associated genes (Table 5):
 
@@ -156,7 +157,7 @@ Orthologous gene mapping through eggNOG-mapper identifies conserved genes by ali
 
 The structural annotation was also performed on a draft genome of the R7 strain consisting of 2 contigs, totaling 9,653,977 base pairs. Using Prokka, 8,532 genes were identified, including 8,416 coding sequences (CDS), 21 rRNA genes, 94 tRNA genes, and 1 tmRNA.
 
-### EggNOG-mapper annotation – _Streptomyces rimosus_ (R7 strain)
+### EggNOG-mapper Annotation Summary – _Streptomyces rimosus_ (R7 strain)
 
 The eggNOG-mapper functional annotation for the R7 genome revealed the following top COG categories:
 
@@ -194,7 +195,7 @@ Orthologous gene mapping identified 8,086 unique seed orthologs, with 21,538 tot
 ***
 ## BLAST Comparison
 ***
-
+Draft
 To investigate genomic differences between the HP126 mutant strain and the R7 wild-type strain of Streptomyces rimosus, a nucleotide-level homology search was conducted using BLAST. The HP126 genome was used as the query against the R7 genome as the reference. The resulting alignments were filtered to retain only high-confidence hits (≥95% identity and ≥500 bp in length), and the results were visualized with Artemis Comparison Tool (ACT) to assess sequence similarity and divergence.
 ACT tool displays alignments between genomes, color-coded by identity: high-identity regions (green/blue) suggest conserved sequences, while low-identity areas (yellow/red) may indicate structural variations like insertions or deletions. Gaps between alignment blocks show where sequences differ or are missing, highlighting genetic differences such as mutations, inversions, or translocations between genomes.
 
