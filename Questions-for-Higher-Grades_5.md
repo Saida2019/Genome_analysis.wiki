@@ -77,7 +77,7 @@ LEADING:20 and TRAILING:20 are to trim bases from the start and end of each read
 
 K-mers are small segments of a DNA or RNA sequence, each of length k. For example, with the sequence ATGCA and k = 3, the possible 3-mers are: ATG, TGC, and GCA. The optimal k-mer size depends on the sequencing depth and specific analysis goals. The choice of k affects bioinformatics tasks like sequence assembly, alignment, and variant detection.
 
-Benefits
+_Benefits_
 
 Small k-mers:
 * Help find overlaps more easily, especially in data with low coverage.
@@ -87,7 +87,7 @@ Large k-mers:
 * More precise, reducing confusion in repetitive areas.
 * Help resolve repetitive regions more clearly.
 
-Problems
+_Problems_
 
 Small k-mers:
 * Can be confused by repeated sequences, leading to mistakes.
