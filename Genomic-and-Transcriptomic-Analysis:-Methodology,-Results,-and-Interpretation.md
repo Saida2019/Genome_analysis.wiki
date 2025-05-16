@@ -1,5 +1,5 @@
-
 ***
+# GENOME ANALYSIS
 ## Quality Control – FastQC
 ***
 
@@ -214,7 +214,7 @@ _The functional annotation results, particularly the high proportion of genes wi
 
 
 ***
-# RNA_Seq
+# Transcriptome analysis
 ***
 ## RNA-Seq Read Assignment Summary – HP126 and R7 Strains
 
