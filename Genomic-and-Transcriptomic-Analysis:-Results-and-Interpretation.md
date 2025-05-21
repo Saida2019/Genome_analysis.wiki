@@ -205,9 +205,8 @@ Orthologous gene mapping identified 8,086 unique seed orthologs, with 21,538 tot
 ***
 ## BLAST Comparison
 ***
-Draft
-To investigate genomic differences between the HP126 mutant strain and the R7 wild-type strain of Streptomyces rimosus, a nucleotide-level homology search was conducted using BLAST. The HP126 genome was used as the query against the R7 genome as the reference. The resulting alignments were filtered to retain only high-confidence hits (≥95% identity and ≥500 bp in length), and the results were visualized with Artemis Comparison Tool (ACT) to assess sequence similarity and divergence.
-ACT tool displays alignments between genomes, color-coded by identity: high-identity regions (green/blue) suggest conserved sequences, while low-identity areas (yellow/red) may indicate structural variations like insertions or deletions. Gaps between alignment blocks show where sequences differ or are missing, highlighting genetic differences such as mutations, inversions, or translocations between genomes.
+
+To investigate genomic differences between the HP126 mutant strain and the R7 wild-type strain of _Streptomyces rimosus_, a nucleotide-level homology search was conducted using BLAST. The resulting alignments were visualized with Artemis Comparison Tool (ACT) to assess sequence similarity and divergence.
 
 <img width="389" alt="image" src="https://github.com/user-attachments/assets/3f99ea30-1427-4fc1-ba32-41ad9accec84" />
 
@@ -215,9 +214,9 @@ ACT tool displays alignments between genomes, color-coded by identity: high-iden
 
 
 ***
-### Interpretation
+### Interpretation of the genome analysis results
 ***
-Draft
+
 _The results of this genomic analysis indicate that both the HP126 and R7 strains of Streptomyces rimosus exhibit high-quality assemblies suitable for further genomic exploration. The genome assemblies are highly contiguous, with high coverage and low error rates, supported by both Illumina short reads and Nanopore long reads. The use of Pilon for polishing significantly enhanced the accuracy of the assemblies at the base level, without altering the overall genomic structure._
 _BUSCO analysis confirmed the completeness of the genomes, with nearly all single-copy orthologs present, suggesting that the assembled genomes are comprehensive and well-suited for downstream functional studies. _
 _The functional annotation results, particularly the high proportion of genes with unknown functions, open avenues for exploring new biochemical pathways, especially those related to secondary metabolites, which are critical for antibiotic production. The COG categories also reflect strong gene activity in areas related to replication, repair, energy production, and transcription, reinforcing the essential biological processes underpinning the genome’s functionality._
@@ -249,7 +248,7 @@ Assigned read percentages ranged from 90–93%, which is very good for transcrip
 
 ##FeatureCounts Summary – R7 Samples
 
-Similarly, R7 strain samples showed high assignment rates, supporting the robustness of genome annotation and mapping quality (Table 10).
+Similarly, R7 strain samples showed high assignment rates (Table 10).
 
 Table 10. FeatureCounts summary statistics for R7
 | Sample ID    | Assigned Reads | Unmapped (%) | No Features (%) | Ambiguous (%) |
@@ -268,19 +267,19 @@ The following analysis compares gene expression between two strain, HP126 and R7
  
 PCA  reduces the high-dimensional RNA-seq data into principal components that capture the largest sources of variance between samples.
 The PCA for the _Streptomyces rimosus_ mutant strain HP126 and the wild-type strain R7 reveals distinct differences in gene expression (Figure 1).
+
 <img width="371" alt="image" src="https://github.com/user-attachments/assets/76e31b69-2658-4737-8c19-e63db50ceea3" />
 
-Figure 1. PCA Analysis in Streptomyces rimosus HP126 and R7
+Figure 1. PCA Analysis in _Streptomyces rimosus_ HP126 and R7
 
-PC1 (98% variance) captures nearly all the variation in gene expression between HP126 and R7. It clearly separates HP126 from R7, meaning the two strains have very different gene expression profiles overall. This suggests that a small group of genes, likely those with significant expression changes, drives the separation.  
-PC2 (1% variance) accounts for a small amount of variation, possibly due to minor technical or biological differences within each group. This almost lack of variation implies that the data is clean, and there are no underlying factors like batch effects, subpopulations, or time-dependent changes influencing gene expression.
-The results indicate that HP126 may have undergone a major genetic perturbation, such as a mutation, deletion, or overexpression, that alters its transcriptional program significantly compared to the wild-type R7 strain. The substantial shift observed along PC1 in HP126 suggests that it could be linked to the activation or repression of specific biological processes, such as antibiotic biosynthesis pathways or stress-response mechanisms. On the other hand, R7 exhibits stable, conserved gene expression, which aligns with the behavior expected from a wild-type strain.
-Overall, this PCA analysis highlights the strong genetic differences between HP126 and R7, with HP126 exhibiting substantial transcriptional perturbations.
+PC1 (98% variance) captures nearly all the variation in gene expression between HP126 and R7. It clearly separates HP126 from R7, meaning the two strains have very different gene expression. This suggests that a small group of genes, likely those with significant expression changes, drives the separation.  
+PC2 (1% variance) accounts for a small amount of variation, possibly due to minor technical or biological differences within each group. This almost lack of variation implies that the data is clean, and there are no underlying factors like batch effects influencing gene expression.
+The results also indicate that HP126 may have undergone a major genetic perturbation, such as a mutation, deletion, or overexpression, that alters its transcriptional program significantly compared to the wild-type R7 strain. The substantial shift observed along PC1 in HP126 suggests that it could be linked to the activation or repression of specific biological processes, such as antibiotic biosynthesis pathways. On the other hand, R7 exhibits stable, conserved gene expression, which aligns with the behavior expected from a wild-type strain.
 
 ### The heatmap
 
 The heatmap below displays the expression levels of the top 50 most variable genes across two strains, HP126 and R7 (Figure 2). Each row represents a gene, and each column represents a sample of respectve strain. 
-The data reveals a separation between the two strains based on gene expression patterns, suggesting clear transcriptional differences. The clustering indicates strain-specific gene expression signatures. Genes toward the top of the heatmap show higher expression in R7, while those toward the bottom are more highly expressed in HP126. This separation may reflect underlying biological differences between the strains (mutant vs. wild type).
+The data reveals a separation between the two strains based on gene expression patterns. The clustering indicates strain-specific gene expression signatures. Genes toward the top of the heatmap show higher expression in R7, while those toward the bottom are more highly expressed in HP126. This separation reflects underlying biological differences between the strains (mutant vs. wild type).
 
 <img width="312" alt="image" src="https://github.com/user-attachments/assets/81bc770e-63dc-491a-8f02-c1f1c590116e" />
 
@@ -295,7 +294,7 @@ Genes on the right side of zero (positive log2 fold change) are upregulated in H
 Figure 3. Volcano plot showing differential gene expression between HP126 and R7 strains.
 
 
-
+### Interpretation of transcriptome analysis results
 
 
 
