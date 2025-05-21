@@ -101,6 +101,7 @@ For this project, raw data management, code organization, and output tracking we
 ###### Results Storage: 
 * The actual outputs of all running codes are stored in the GA_results folder within the working directory on UPPMAX. This folder contains several subfolders that separate different analysis runs and results. These subfolders help to clearly organize the results of various analyses, making it easier to locate specific outputs associated with different experimental conditions or runs.
 
+Note: Due to space limitations, some results may be stored in the project directory (/proj/uppmax2025-3)
 
 ## Deliverables
 * Assembled and annotated genome of *S. rimosus* R7 and HP126.
