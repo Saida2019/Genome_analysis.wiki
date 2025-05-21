@@ -31,8 +31,9 @@ c. Polishing the Assembly to Correct Errors:
     
 d. Validation of the Assembly:
 
+* Quast
+* Busco
 * MUMmerplot
-
 
 ###### Genome Annotation
 a. Identification of Protein-Coding Genes and Regulatory Elements:
@@ -53,16 +54,11 @@ a. Alignment of RNA-Seq Reads to the Assembled Genome:
     
 b. Counting Reads Mapping to Gene Features:
 
-* Htseq
 * FeatureCounts v2.0.0
 
 c. Differential Gene Expression (DGE) Analysis:
 
 * DESeq2 (R code)
-
-d. Functional Annotation of Differentially Expressed Genes (DEGs):
-
-* eggNOGmapper (for gene function mapping)
 
 
 ## Timeline & Milestones   
@@ -78,14 +74,14 @@ d. Functional Annotation of Differentially Expressed Genes (DEGs):
 | 22 April       | Genome annotation                   | Prokka v1.11       | <10 min (2 cores)                                 | Done |
 |                | Annotation improvement               | eggNOGmapper       | <16 min (2 cores)                                    | Done |
 | 25 April       | Transcriptome analysis: Read Mapping | BWA                | Indexing: <1 min <br> DNA reads: <10 min/sample <br> RNA reads: <15 min/sample | Done |
-|                | Differential expression analysis    | FeatureCounts, DESeq2 | <5 min/sample (FeatureCounts) <br> 15 min (DESeq2) | Pending |
-| 28 April       |  Genome comparison      | BLAST       | -                  <1 min (2 cores)                               | Pending |
+|                | Differential expression analysis    | FeatureCounts, DESeq2 | <5 min/sample (FeatureCounts) <br> 15 min (DESeq2) | Done |
+| 28 April       |  Genome comparison      | BLAST       | -                  <1 min (2 cores)                               | Done |
 |        |                    |              |                                   |
-| 02 May         | Biological interpretation           | -                  | -                                                 | Pending |
-| 09 May         | Biological interpretation           | -                  | -                                                 | Pending |
-| 15 May         | Extra analysis                      | -                  | -                                                 | Pending |
-| 17 May         | Extra analysis                      | -                  | -                                                 | Pending |
-| 20 May         | Finalizing                          | -                  | -                                                 | Pending |
+| 02 May         | Biological interpretation           | -                  | -                                                 | Done |
+| 09 May         | Biological interpretation           | -                  | -                                                 | Done |
+| 15 May         | Extra analysis                      | -                  | -                                                 | Done |
+| 17 May         | Extra analysis                      | -                  | -                                                 | Done |
+| 20 May         | Finalizing                          | -                  | -                                                 | Done |
 
 
 
@@ -110,7 +106,6 @@ For this project, raw data management, code organization, and output tracking we
 * Assembled and annotated genome of *S. rimosus* R7 and HP126.
 * List of key mutations and genomic rearrangements in the hyperproducer strain.
 * Comprehensive differential expression analysis report.
-* Functional pathway insights identifying key regulatory mechanisms for oxytetracycline production.
 * Final research report summarizing findings and biological interpretations.
 
 
