@@ -277,6 +277,7 @@ SAM (Sequence Alignment/Map) files are a text-based format used to store informa
 * QUAL: Quality score (Phred scores).
  
 Example:
+
 SRR24516464.1	99	gnl|Prokka|GDBGCFLD_1	4016699	0	75M	=	4016780	156	CCGTCNTCGCCTTGGTAGGCCATTACCCCACCAACAAGCTGATAGGCCGCGGGCTCATCCTGCACCGCCGGAGCT	AAAAA#EEEEEEEEEEEEEEEAEE6EEAAEEEEEEEEAEAEEEEEAEAEEEAEEEEEEEEEEEEEEE<<A6EEEA	NM:i:1	MD:Z:5G69	MC:Z:75M	MQ:i:0	AS:i:73	XS:i:73
 
 SAM files are human-readable, but they require a significant amount of storage space. BAM files are the binary counterpart of SAM files. They contain identical information but are compressed, making them more storage- and processing-efficient. Therefore, BAM files are typically preferred due to smaller file sizes and faster data access. 
