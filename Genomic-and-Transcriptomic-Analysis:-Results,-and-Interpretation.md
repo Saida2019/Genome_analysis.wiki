@@ -28,6 +28,16 @@ Table 2. Trimmed read statistics summary
 |                  | SRR24413071_2_trimmed.fastq.gz                | 1,374,052       | 100–300 bp        | 72% |
 |                  | SRR24413071_2_unpaired.trimmed.fastq.gz       | 166             | 127–300 bp        | 48% |
 
+Example:
+Before trimming
+
+<img width="468" alt="image" src="https://github.com/user-attachments/assets/5f3790c7-6d9a-4014-a588-ed8ca4ac01d7" />
+
+After trimming
+
+<img width="468" alt="image" src="https://github.com/user-attachments/assets/5dccd9b8-ae0e-49c1-b3b0-691f1019ab4e" />
+
+
 
 ***
 ## Genome Assembly – Flye
@@ -70,7 +80,7 @@ R7 Strain
 * Assembly: Contig number remained unchanged, suggesting high structural integrity.
 * VCF Summary: Identified 9,647,673 SNPs and 5,976 complex changes.
 
-Pilon polishing effectively improved the base-level accuracy of both assemblies without altering the overall contig structure, confirming its precision-refinement role. The variant calls in the VCF files exceeded the number of actual corrections, indicating that while many variants were identified, only a subset met Pilon's correction criteria. 
+Pilon polishing effectively improved the base-level accuracy of both assemblies without altering the overall contig structure. The variant calls in the VCF files exceeded the number of actual corrections. This may indicate that while many variants were identified, only a subset of them met Pilon's correction criteria. 
 
 
 ***
@@ -79,14 +89,14 @@ Pilon polishing effectively improved the base-level accuracy of both assemblies 
 
 To assess the quality of genome assemblies post-polishing, QUAST was used to evaluate the HP126 and R7 strains assembled from Illumina short-read data and refined with Pilon. The results for both strains are summarized below:
 * HP126: The polished genome comprises 4 contigs (8.77 Mb total), with high contiguity (N50 = 6.99 Mb), 90.95% reference coverage, and minimal redundancy (duplication ratio = 1.003). Error rates were low (1.97 mismatches, 4.34 indels per 100 kbp), indicating strong base-level accuracy.
-* R7: The assembly contains 2 contigs (9.65 Mb total), with exceptional contiguity (N50 = 9.36 Mb), 99.93% reference coverage, and no redundancy (duplication ratio = 1.000). Base-level error rates were very low (0.20 mismatches, 1.78 indels per 100 kbp), reflecting high assembly fidelity.
+* R7: The assembly contains 2 contigs (9.65 Mb total), with good contiguity (N50 = 9.36 Mb), 99.93% reference coverage, and no redundancy (duplication ratio = 1.000). Error rates were very low (0.20 mismatches, 1.78 indels per 100 kbp), which reflects high assembly fidelity.
 
 
 ***
 ## BUSCO Evaluation of HP126 and R7 Genome Assemblies 
 ***
 
-To evaluate the quality and completeness of genome assemblies for the Streptomyces strains HP126 and R7, BUSCO (Benchmarking Universal Single-Copy Orthologs) analyses were performed using the prok_genome_prod mode with Prodigal as the gene predictor. These results provide a benchmark for gene content completeness and structural continuity, which are critical for downstream functional and comparative genomics. The results are summarized below:
+To evaluate the quality and completeness of genome assemblies for the Streptomyces strains HP126 and R7, BUSCO (Benchmarking Universal Single-Copy Orthologs) analyses were performed. The results are summarized below:
 
 _**HP126 Assembly**_
 * Genome Size: 8.77 Mb (8772034) | Contigs: 4 | N50: 6 Mb
@@ -106,7 +116,7 @@ _**R7 Assembly**_
 * Fragmented: 0.8%
 * Missing: 0.0%
 
-Both genome assemblies exhibit high completeness and contiguity, with all BUSCO genes accounted for and no assembly gaps. The majority of genes are single-copy, and the few duplications observed are within expected biological variation. These polished assemblies are well-suited as references for genome annotation and comparative genomic studies.
+Both genome assemblies exhibit high completeness and contiguity, with all BUSCO genes accounted for and no assembly gaps. The majority of genes are single-copy, and the few duplications observed. 
 
 
 ***
@@ -119,7 +129,7 @@ The structural annotation was performed on a polished genome consisting of 4 con
 
 ### EggNOG-mapper annotation Summary – _Streptomyces rimosus_ (HP126 strain)
 
-The functional categories assigned to the S. rimosus HP126 genome were analyzed using eggNOG-mapper annotations. Below is a summary of the top categories based on the number of associated genes (Table 5):
+The functional categories assigned to the _S. rimosus_ HP126 genome were analyzed using eggNOG-mapper annotations. Below is a summary of the top categories based on the number of associated genes (Table 5):
 
 Table 5. Summary of the top 8 COG categories, including description and gene counts
 | COG Category | Description                                | Gene Count |
@@ -135,7 +145,7 @@ Table 5. Summary of the top 8 COG categories, including description and gene cou
 
 _Antibiotic-Related Gene Annotations – _S. rimosus_ (HP126 strain)_
 
-A total of 22 genes were identified with annotations referencing "antibiotic" (Table 6). Most of these fall into the "S" (Function unknown) category, suggesting potentially novel or poorly characterized antibiotic-related proteins in S. rimosus. Additional categories include transcriptional regulation ("K") and defense mechanisms ("V"), consistent with known antibiotic biosynthetic and resistance pathways.
+A total of 22 genes were identified with annotations referencing "antibiotic" (Table 6). Most of these fall into the "S" (Function unknown) category, suggesting potentially novel or poorly characterized antibiotic-related proteins in _S. rimosus_. Additional categories include transcriptional regulation ("K") and defense mechanisms ("V"), consistent with known antibiotic biosynthetic and resistance pathways.
 
 Table 6. Antibiotic-related gene annotations in Streptomyces rimosus (HP126 strain) based on COG categories.
 | COG Category | Description                           | Gene Count |
@@ -178,7 +188,7 @@ _Antibiotic-Related Gene Annotations – S. rimosus (R7 strain)_
 
 A total of 27 genes were identified with antibiotic-related annotations (Table 8). Most fall under "Function unknown" (S), suggesting potential involvement in antibiotic biosynthesis or resistance. Key categories include transcription (K) and defense mechanisms (V).
 
-Table 8. Antibiotic-related gene annotations in Streptomyces rimosus (R7 strain) based on COG categories.
+Table 8. Antibiotic-related gene annotations in _Streptomyces rimosus_ (R7 strain) based on COG categories.
 | COG Category | Description                                    | Gene Count |
 |--------------|------------------------------------------------|------------|
 | S            | Function unknown or poorly characterized        | 13         |
@@ -219,7 +229,7 @@ _The functional annotation results, particularly the high proportion of genes wi
 ## RNA-Seq Read Assignment Summary – HP126 and R7 Strains
 
 BWA algorithm was used for RNA read mapping. Illimina RNA-seq reads from three samples of the HP126 strain and three samples of the R7 strain were mapped separately to the assembled R7 genome. The SAM files generated by BWA were converted to BAM format and then used as input for the featureCounts tool.
-To evaluate RNA-Seq data quality and annotation compatibility, read assignment statistics were generated using featureCounts. The analysis reports the number of reads successfully assigned to genomic features and categorizes unassigned reads to help identify potential sources of data loss.
+To evaluate RNA-Seq data quality and annotation compatibility, read assignment statistics were generated using featureCounts. 
 
 ## FeatureCounts Summary – HP126 Samples
 
@@ -232,7 +242,7 @@ Table 9. FeatureCounts summary statistics for HP126
 | SRR24516460  | 19.96M         | 4.1%         | 3.9%            | 0.49%         |
 | SRR24516461  | 18.16M         | 4.3%         | 4.1%            | 0.58%         |
 
-Assigned read percentages ranged from 90–93%, which is excellent for transcriptomic data. Unassigned reads were primarily attributed to:
+Assigned read percentages ranged from 90–93%, which is very good for transcriptomic data. Unassigned reads were primarily attributed to:
 * No matching annotation (NoFeatures)
 * Ambiguity due to overlapping features
 * Unmapped reads
@@ -257,7 +267,7 @@ The following analysis compares gene expression between two strain, HP126 and R7
 ### The Principal Component Analysis (PCA) 
  
 PCA  reduces the high-dimensional RNA-seq data into principal components that capture the largest sources of variance between samples.
-The PCA for the Streptomyces rimosus mutant strain HP126 and the wild-type strain R7 reveals distinct differences in gene expression (Figure 1).
+The PCA for the _Streptomyces rimosus_ mutant strain HP126 and the wild-type strain R7 reveals distinct differences in gene expression (Figure 1).
 <img width="371" alt="image" src="https://github.com/user-attachments/assets/76e31b69-2658-4737-8c19-e63db50ceea3" />
 
 Figure 1. PCA Analysis in Streptomyces rimosus HP126 and R7
