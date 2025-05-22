@@ -316,6 +316,7 @@ Table 11. Selected Annotated Genes and Predicted Functions in _S.rimosus_ HP126
 | GDBGCFLD_00350   | Polyketide synthase                             |
 | GDBGCFLD_00352   | Polyketide synthase                             |
 | GDBGCFLD_01132   | Pyridoxal-phosphate dependent enzyme            |
+| GDBGCFLD_03714   | -                                               |
 | GDBGCFLD_03715   | -                                               |
 | GDBGCFLD_03716   | -                                               |
 | GDBGCFLD_04097   | Phosphopantetheine attachment site              |
