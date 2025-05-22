@@ -208,20 +208,29 @@ Orthologous gene mapping identified 8,086 unique seed orthologs, with 21,538 tot
 
 To investigate genomic differences between the HP126 mutant strain and the R7 wild-type strain of _Streptomyces rimosus_, a nucleotide-level homology search was conducted using BLAST. The resulting alignments were visualized with Artemis Comparison Tool (ACT) to assess sequence similarity and divergence.
 
-<img width="389" alt="image" src="https://github.com/user-attachments/assets/3f99ea30-1427-4fc1-ba32-41ad9accec84" />
+Figure 1 presents the BLASTN analysis and ACT visualization results. When compared with the genomic structure provided by the authors (Figure 2), an inverted repeat (IR) between the two strains can be observed. In HP126, the position and orientation of two large DNA segments within R7—regions 3 and 5—have been altered. The inverted region seen in the ACT results corresponds to these changes.
+Additionally, a deletion at the start of region 3 in HP126 is visible in the ACT figure. This structural change represents a 171.9 kb deletion in region 3.
+As also noted in the original study, deletions are present at the far end of the chromosome in HP126, corresponding to the LTR in R7. These changes are visible in Figure 1 as well.Furthermore, several deleted segments are present in the central part of the genome in HP126, identified as region 4. These observations align with the findings reported by the original authors.
+
+In addition, the figure shows that parts of contigs 2, 3, and part of 4 overlap in the HP strain. This can be explained by the fact that the mutant plasmid have taken in about 199.9 kb and 127.4 kb through large-scale duplications from chromosomal regions 1 and 3. These duplicated segments are why we see overlapping sequences with region 3 and the copied part of region 1 at the end of the HP126 chromosome.
+
 
 <img width="466" alt="image" src="https://github.com/user-attachments/assets/c88d3953-0655-474f-a47e-218c6d754586" />
 
+Figure 1. ACT visualuzation result.
+
 <img width="521" alt="image" src="https://github.com/user-attachments/assets/a6e16585-afb5-4032-961d-665542f1ce8d" />
+
+Figure 2. The genomic repertoire of the linear chromosome and the plasmid of the three _S.rimosus_ strains
 
 ***
 ### Interpretation of the genome analysis results
 ***
 
-_The results of this genomic analysis indicate that both the HP126 and R7 strains of Streptomyces rimosus exhibit high-quality assemblies suitable for further genomic exploration. The genome assemblies are highly contiguous, with high coverage and low error rates, supported by both Illumina short reads and Nanopore long reads. The use of Pilon for polishing significantly enhanced the accuracy of the assemblies at the base level, without altering the overall genomic structure._
-_BUSCO analysis confirmed the completeness of the genomes, with nearly all single-copy orthologs present, suggesting that the assembled genomes are comprehensive and well-suited for downstream functional studies. _
-_The functional annotation results, particularly the high proportion of genes with unknown functions, open avenues for exploring new biochemical pathways, especially those related to secondary metabolites, which are critical for antibiotic production. The COG categories also reflect strong gene activity in areas related to replication, repair, energy production, and transcription, reinforcing the essential biological processes underpinning the genome’s functionality._
+The results of this genomic analysis show that the R7 strains of Streptomyces rimosus have high-quality genome assemblies, closely matching those reported by the original authors. These assemblies are highly contiguous, with strong coverage and low error rates, supported by both Illumina short reads and Nanopore long reads. Polishing with Pilon further improved base-level accuracy without affecting the overall genome structure.
+BUSCO analysis confirmed that the genomes are nearly complete, with most single-copy orthologs present. This suggests that the assemblies are reliable and suitable for downstream functional studies. Functional annotation revealed that a large portion of the predicted genes have unknown functions.
 
+The HP126 strain also yielded a good-quality assembly, though it was not fully complete, as it consists of four contigs. In total, 7,758 genes were identified in the HP126 genome using Prokka annotation, which is fewer than the number reported by the original authors. This difference may be due to variations in processing strategies and tools compared to those used by the authors. Additionally, duplicated regions—particularly at the chromosome’s end—as well as segments of the chromosome duplicated and transferred to the plasmid, likely contributed to the incomplete assembly. These structural complexities may require further refinement in the analysis process.
 
 ***
 # Transcriptome analysis
@@ -297,7 +306,13 @@ Figure 3. Volcano plot showing differential gene expression between HP126 and R7
 
 ### Interpretation of transcriptome analysis results
 
+The transcriptomic analysis of _Streptomyces rimosus_ strains HP126 and R7 reveals notable differences in gene expression, which are likely due to the genetic alterations present in the mutant HP126 strain. The high-quality RNA-Seq data, with strong alignment and read assignment rates, demonstrate accurate sample processing and compatibility with the genome annotation.
 
+Principal Component Analysis (PCA) clearly distinguishes the two strains, with PC1 explaining 98% of the variation. This clear separation indicates significant changes in gene expression in HP126, likely resulting from genetic modifications such as deletions, duplications or altered regulatory mechanisms.
+
+Further differential expression analysis shows numerous genes that are upregulated in HP126 compared to R7. Visualizations from the heatmap and volcano plot confirm distinct gene expression patterns, highlighting the biological differences between the wild-type and mutant strains.
+
+In summary, we can conclude that HP126 has undergone extensive transcriptional reprogramming, potentially affecting antibiotic biosynthesis, while R7 maintains a stable gene expression profile typical of a wild-type strain.
 
 
 
