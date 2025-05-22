@@ -212,6 +212,7 @@ To investigate genomic differences between the HP126 mutant strain and the R7 wi
 
 <img width="466" alt="image" src="https://github.com/user-attachments/assets/c88d3953-0655-474f-a47e-218c6d754586" />
 
+<img width="521" alt="image" src="https://github.com/user-attachments/assets/a6e16585-afb5-4032-961d-665542f1ce8d" />
 
 ***
 ### Interpretation of the genome analysis results
