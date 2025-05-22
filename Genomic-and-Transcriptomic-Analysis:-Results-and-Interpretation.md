@@ -306,7 +306,6 @@ Figure 3. Volcano plot showing differential gene expression between HP126 and R7
 Annotation description of some highly upregulated genes are given Table 11.
 
 Table 11. Selected Annotated Genes and Predicted Functions in _S.rimosus_ HP126
-## Gene Function Summary
 
 | Query            | Description                                     |
 |------------------|-------------------------------------------------|
