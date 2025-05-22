@@ -44,7 +44,7 @@ a. Identification of Protein-Coding Genes and Regulatory Elements:
 b. Genomic Rearrangements Analysis:
 
 * BLASTN (to compare genomes against each other)
-* * Filtering criteria: 99% sequence identity
+* Artemis Comparison Tool
  
 ###### Transcriptome Analysis
 a. Alignment of RNA-Seq Reads to the Assembled Genome:
@@ -59,6 +59,9 @@ b. Counting Reads Mapping to Gene Features:
 c. Differential Gene Expression (DGE) Analysis:
 
 * DESeq2 (R code)
+* * PCA analysis
+* * Heatmap
+* * Volcano Plot
 
 
 ## Timeline & Milestones   
