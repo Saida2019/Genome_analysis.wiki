@@ -303,6 +303,26 @@ Genes on the right side of zero (positive log2 fold change) are upregulated in H
 
 Figure 3. Volcano plot showing differential gene expression between HP126 and R7 strains.
 
+Annotation description of some highly upregulated genes are given Table 11.
+
+Table 11. Selected Annotated Genes and Predicted Functions in _S.rimosus_ HP126
+## Gene Function Summary
+
+| Query            | Description                                     |
+|------------------|-------------------------------------------------|
+| GDBGCFLD_00071   | Short-chain dehydrogenase reductase sdr         |
+| GDBGCFLD_00076   | Mandelate Racemase Muconate Lactonizing         |
+| GDBGCFLD_00330   | Belongs to the FPP GGPP synthase family         |
+| GDBGCFLD_00344   | Cytochrome P450                                 |
+| GDBGCFLD_00350   | Polyketide synthase                             |
+| GDBGCFLD_00352   | Polyketide synthase                             |
+| GDBGCFLD_01132   | Pyridoxal-phosphate dependent enzyme            |
+| GDBGCFLD_03715   | -                                               |
+| GDBGCFLD_03716   | -                                               |
+| GDBGCFLD_04097   | Phosphopantetheine attachment site              |
+| GDBGCFLD_05735   | Serine threonine protein kinase                 |
+| GDBGCFLD_05932   | ABC transporter                                 |
+
 
 ### Interpretation of transcriptome analysis results
 
@@ -315,6 +335,9 @@ Further differential expression analysis shows numerous genes that are upregulat
 In summary, we can conclude that HP126 has undergone extensive transcriptional reprogramming, potentially affecting antibiotic biosynthesis, while R7 maintains a stable gene expression profile typical of a wild-type strain.
 
 
+
+
+***
 
 ## ADDITIONAL RESULTS
 ### Key Functional Groups Summary in HP126
