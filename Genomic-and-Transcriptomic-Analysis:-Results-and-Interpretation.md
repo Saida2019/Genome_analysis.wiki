@@ -3,7 +3,8 @@
 ## Quality Control – FastQC
 ***
 
-FastQC was used for quality checking of Illumina reads. While most of the quality statistics were good, the quality scores of the bases, especially in the reverse strand, were very low towards the end of the reads. Therefore, Trimmomatic was used for quality filtering and adapter trimming. The basic FastQC summary of raw reads before and after trimming is shown in Tables 1 and 2 below. Trimming improved the overall read quality compared to the raw data. However, I would recommend using a stricter approach—such as adding SLIDINGWINDOW:4:20—to remove low-quality regions within reads. This is because LEADING and TRAILING only trim bases from the extreme ends, and stretches of low-quality bases (below Q15) still remain just inside the read ends.
+FastQC was used for quality checking of Illumina reads. While most of the quality statistics were good, the quality scores of the bases, especially in the reverse strand, were very low towards the end of the reads. Therefore, Trimmomatic was used for quality filtering and adapter trimming. The basic FastQC summary of raw reads before and after trimming is shown in Tables 1 and 2 below. Trimming improved the overall read quality compared to the raw data. However, I would recommend using a stricter approach—such as adding SLIDINGWINDOW:4:20—to remove low-quality regions within reads. This is because LEADING and TRAILING only trim bases from the extreme ends, and stretches of low-quality bases (below Q15) still remain just inside the read ends. Some example results before and after read processing with Trimmomatic are shown below in **Figure 1** and **Figure 2**, respectively.
+
 The quality of Nanopore reads was suboptimal, particularly toward the ends of the sequences, where per-base quality scores were low. However, we did not perform any quality filtering on these reads, as Illumina data was subsequently used to polish the assembly.
 
 Table 1. Basic statistics summary of raw reads
@@ -28,16 +29,14 @@ Table 2. Trimmed read statistics summary
 |                  | SRR24413071_2_trimmed.fastq.gz                | 1,374,052       | 100–300 bp        | 72% |
 |                  | SRR24413071_2_unpaired.trimmed.fastq.gz       | 166             | 127–300 bp        | 48% |
 
-Example:
-Before trimming
 
 <img width="468" alt="image" src="https://github.com/user-attachments/assets/5f3790c7-6d9a-4014-a588-ed8ca4ac01d7" />
 
-After trimming
+Figure 1. FastQC result before read processing.
 
 <img width="468" alt="image" src="https://github.com/user-attachments/assets/5dccd9b8-ae0e-49c1-b3b0-691f1019ab4e" />
 
-
+Figure 2. FastQC result after read processing.
 
 ***
 ## Genome Assembly – Flye
@@ -208,20 +207,20 @@ Orthologous gene mapping identified 8,086 unique seed orthologs, with 21,538 tot
 
 To investigate genomic differences between the HP126 mutant strain and the R7 wild-type strain of _Streptomyces rimosus_, a nucleotide-level homology search was conducted using BLAST. The resulting alignments were visualized with Artemis Comparison Tool (ACT) to assess sequence similarity and divergence.
 
-Figure 1 presents the BLASTN analysis and ACT visualization results. When compared with the genomic structure provided by the authors (Figure 2), an inverted repeat (IR) between the two strains can be observed. In HP126, the position and orientation of two large DNA segments within R7—regions 3 and 5—have been altered. The inverted region seen in the ACT results corresponds to these changes.
+Figure 3 presents the BLASTN analysis and ACT visualization results. When compared with the genomic structure provided by the authors (Figure 4), an inverted repeat (IR) between the two strains can be observed. In HP126, the position and orientation of two large DNA segments within R7—regions 3 and 5—have been altered. The inverted region seen in the ACT results corresponds to these changes.
 Additionally, a deletion at the start of region 3 in HP126 is visible in the ACT figure. This structural change represents a 171.9 kb deletion in region 3.
-As also noted in the original study, deletions are present at the far end of the chromosome in HP126, corresponding to the LTR in R7. These changes are visible in Figure 1 as well.Furthermore, several deleted segments are present in the central part of the genome in HP126, identified as region 4. These observations align with the findings reported by the original authors.
+As also noted in the original study, deletions are present at the far end of the chromosome in HP126, corresponding to the LTR in R7. These changes are visible in Figure 3 as well. Furthermore, several deleted segments are present in the central part of the genome in HP126, identified as region 4. These observations align with the findings reported by the original authors.
 
 In addition, the figure shows that parts of contigs 2, 3, and part of 4 overlap in the HP strain. This can be explained by the fact that the mutant plasmid have taken in about 199.9 kb and 127.4 kb through large-scale duplications from chromosomal regions 1 and 3. These duplicated segments are why we see overlapping sequences with region 3 and the copied part of region 1 at the end of the HP126 chromosome.
 
 
 <img width="466" alt="image" src="https://github.com/user-attachments/assets/c88d3953-0655-474f-a47e-218c6d754586" />
 
-Figure 1. ACT visualuzation result.
+Figure 3. ACT visualuzation result.
 
 <img width="521" alt="image" src="https://github.com/user-attachments/assets/a6e16585-afb5-4032-961d-665542f1ce8d" />
 
-Figure 2. The genomic repertoire of the linear chromosome and the plasmid of the three _S.rimosus_ strains (Beganovic et al. Microbial Cell Factories (2023) 22:222)
+Figure 4. The genomic repertoire of the linear chromosome and the plasmid of the three _S.rimosus_ strains (Beganovic et al. Microbial Cell Factories (2023) 22:222)
 
 ***
 ### Interpretation of the genome analysis results
@@ -276,11 +275,11 @@ The following analysis compares gene expression between two strain, HP126 and R7
 ### The Principal Component Analysis (PCA) 
  
 PCA  reduces the high-dimensional RNA-seq data into principal components that capture the largest sources of variance between samples.
-The PCA for the _Streptomyces rimosus_ mutant strain HP126 and the wild-type strain R7 reveals distinct differences in gene expression (Figure 1).
+The PCA for the _Streptomyces rimosus_ mutant strain HP126 and the wild-type strain R7 reveals distinct differences in gene expression (Figure 5).
 
 <img width="371" alt="image" src="https://github.com/user-attachments/assets/76e31b69-2658-4737-8c19-e63db50ceea3" />
 
-Figure 1. PCA Analysis in _Streptomyces rimosus_ HP126 and R7
+Figure 5. PCA Analysis in _Streptomyces rimosus_ HP126 and R7
 
 PC1 (98% variance) captures nearly all the variation in gene expression between HP126 and R7. It clearly separates HP126 from R7, meaning the two strains have very different gene expression. This suggests that a small group of genes, likely those with significant expression changes, drives the separation.  
 PC2 (1% variance) accounts for a small amount of variation, possibly due to minor technical or biological differences within each group. This almost lack of variation implies that the data is clean, and there are no underlying factors like batch effects influencing gene expression.
@@ -288,20 +287,20 @@ The results also indicate that HP126 may have undergone a major genetic perturba
 
 ### The heatmap
 
-The heatmap below displays the expression levels of the top 50 most variable genes across two strains, HP126 and R7 (Figure 2). Each row represents a gene, and each column represents a sample of respectve strain. 
+The heatmap below displays the expression levels of the top 50 most variable genes across two strains, HP126 and R7 (Figure 6). Each row represents a gene, and each column represents a sample of respectve strain. 
 The data reveals a separation between the two strains based on gene expression patterns. The clustering indicates strain-specific gene expression signatures. Genes toward the top of the heatmap show higher expression in R7, while those toward the bottom are more highly expressed in HP126. This separation reflects underlying biological differences between the strains (mutant vs. wild type).
 
 <img width="312" alt="image" src="https://github.com/user-attachments/assets/81bc770e-63dc-491a-8f02-c1f1c590116e" />
 
-Figure 2. Heatmap of the top 50 most variable genes across HP126 and R7 strains.
+Figure 6. Heatmap of the top 50 most variable genes across HP126 and R7 strains.
 
 ### Volcano Plot 
-Figure 3 below shows the volcano plot depicting gene expression differences between HP126 and R7. The plot visualizes differentially expressed genes in HP126 vs R7, with the x-axis representing the log2 fold change and the y-axis representing the p-value. Genes that meet the criteria for differential expression (p-value < 0.05 and fold change > 1) are considered biologically significant.
+Figure 7 below shows the volcano plot depicting gene expression differences between HP126 and R7. The plot visualizes differentially expressed genes in HP126 vs R7, with the x-axis representing the log2 fold change and the y-axis representing the p-value. Genes that meet the criteria for differential expression (p-value < 0.05 and fold change > 1) are considered biologically significant.
 Genes on the right side of zero (positive log2 fold change) are upregulated in HP126 compared to R7, indicating higher expression in HP126. In contrast, genes on the left side of zero (negative log2 fold change) are downregulated in HP126 relative to R7, indicating lower expression in HP126.
 
 <img width="383" alt="image" src="https://github.com/user-attachments/assets/1ea14232-3e28-4c02-8ab2-518d1bb30b4d" />
 
-Figure 3. Volcano plot showing differential gene expression between HP126 and R7 strains.
+Figure 7. Volcano plot showing differential gene expression between HP126 and R7 strains.
 
 Annotation description of some highly upregulated genes are given Table 11.
 
