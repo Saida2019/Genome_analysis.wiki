@@ -129,7 +129,7 @@ The structural annotation was performed on a polished genome consisting of 4 con
 
 ### EggNOG-mapper annotation Summary – _Streptomyces rimosus_ (HP126 strain)
 
-The functional categories assigned to the _S. rimosus_ HP126 genome were analyzed using eggNOG-mapper annotations. Below is a summary of the top categories based on the number of associated genes (Table 5). A list of the key functional groups in HP126 is provided at the end of the report as an additional result.
+The functional categories assigned to the _S. rimosus_ HP126 genome were analyzed using eggNOG-mapper annotations. Below is a summary of the top categories based on the number of associated genes (Table 5). A list of the key functional groups in HP126 is provided at the end of the report as an supplementary data.
 
 Table 5. Summary of the top 8 COG categories, including description and gene counts
 | COG Category | Description                                | Gene Count |
@@ -339,7 +339,7 @@ In summary, we can conclude that HP126 has undergone extensive transcriptional r
 
 ***
 
-## ADDITIONAL RESULTS
+## SUPPLEMENTARY DATA
 ### Key Functional Groups Summary in HP126
 
 - **10** Antibiotic biosynthesis monooxygenase
