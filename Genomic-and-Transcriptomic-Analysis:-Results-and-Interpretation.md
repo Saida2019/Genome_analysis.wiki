@@ -380,4 +380,13 @@ In summary, we can conclude that HP126 has undergone extensive transcriptional r
 - **1** An essential GTPase that binds both GDP and GTP, with rapid nucleotide exchange. Plays a role in 16S rRNA processing and 30S ribosomal subunit biogenesis and possibly also in cell cycle regulation and energy metabolism
 
 
+## Mummerplot result for strains
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/a96e0242-651b-4b52-a04e-43f088099b9b" />
+
+Figure 9. Mummerplot graph for HP126
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/8ebd2aa6-e1ca-443e-aace-a4586283fab2" />
+
+Figure 10. Mummerplot graph for R7
 
