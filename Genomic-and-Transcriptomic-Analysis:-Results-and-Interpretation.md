@@ -217,7 +217,7 @@ In addition, the figure shows that parts of contigs 2, 3, and part of 4 overlap 
 
 Figure 3. ACT visualuzation result.
 
-<img width="513" alt="image" src="https://github.com/user-attachments/assets/6845d11d-3f54-41e8-899a-be9b346092de" />
+<img width="513" alt="image" src="https://github.com/user-attachments/assets/b0ae9b85-6be7-416a-9088-ff6e6384847d" />
 
 Figure 4. Inverted region on HP126 chromosome compared to R7
 
